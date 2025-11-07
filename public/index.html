@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registrar Compromissos</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; }
+    .compromisso { margin-bottom: 20px; border: 1px solid #ccc; padding: 10px; }
+    button { margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Registrar Compromissos</h1>
+
+  <div id="form-container">
+    <div class="compromisso">
+      <input placeholder="Descrição" name="descricao" />
+      <input placeholder="Data (dd/mm/aaaa)" name="data" />
+      <input placeholder="Hora (hh:mm)" name="hora" />
+      <input placeholder="Telefone (+55...)" name="telefone" />
+      <input placeholder="Tipo (ex: conta, consulta...)" name="tipo" />
+    </div>
+  </div>
+
+  <button onclick="adicionarCampo()">+ Adicionar compromisso</button>
+  <button onclick="enviar()">Enviar</button>
+
+  <p id="resposta"></p>
+
+  <script>
+    function adicionarCampo() {
+      const container = document.getElementById('form-container');
+      const novo = container.firstElementChild.cloneNode(true);
+      novo.querySelectorAll('input').forEach(input => input.value = '');
+      container.appendChild(novo);
+    }
+
+    async function enviar() {
+      const blocos = document.querySelectorAll('.compromisso');
+      const dados = [];
+
+      blocos.forEach(bloco => {
+        const inputs = bloco.querySelectorAll('input');
+        const item = {};
+        inputs.forEach(input => {
+          item[input.name] = input.value;
+        });
+        dados.push(item);
+      });
+
+      const resposta = await fetch('http://localhost:3000/compromissos', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(dados)
+      });
+
+      const resultado = await resposta.json();
+      document.getElementById('resposta').innerText = resultado.mensagem || resultado.erro;
+    }
+  </script>
+</body>
+</html>

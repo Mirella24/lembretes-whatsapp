@@ -1,0 +1,26 @@
+2025/11/05-23:46:37.302 2424 Reusing MANIFEST C:\Users\mirel\lembretes-whatsapp\.wwebjs_auth\session-lembretes\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/11/05-23:46:37.303 2424 Recovering log #417
+2025/11/05-23:46:37.447 2424 Reusing old log C:\Users\mirel\lembretes-whatsapp\.wwebjs_auth\session-lembretes\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000417.log 
+2025/11/05-23:46:39.533 16b8 Level-0 table #427: started
+2025/11/05-23:46:39.602 16b8 Level-0 table #427: 601870 bytes OK
+2025/11/05-23:46:39.610 16b8 Delete type=0 #417
+2025/11/05-23:46:39.611 16b8 Manual compaction at level-0 from '\x00(\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00)\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/11/05-23:46:47.942 2ea4 Compacting 1@1 + 6@2 files
+2025/11/05-23:46:48.482 2ea4 Generated table #428@1: 74309 keys, 2236557 bytes
+2025/11/05-23:46:48.823 2ea4 Generated table #429@1: 36265 keys, 2195953 bytes
+2025/11/05-23:46:49.364 2ea4 Generated table #430@1: 59754 keys, 2227524 bytes
+2025/11/05-23:46:49.566 2ea4 Generated table #431@1: 18155 keys, 2184421 bytes
+2025/11/05-23:46:49.857 2ea4 Generated table #432@1: 33505 keys, 2182565 bytes
+2025/11/05-23:46:50.113 2ea4 Generated table #433@1: 45009 keys, 1061574 bytes
+2025/11/05-23:46:50.113 2ea4 Compacted 1@1 + 6@2 files => 12088594 bytes
+2025/11/05-23:46:50.116 2ea4 compacted to: files[ 0 0 6 0 0 0 0 ]
+2025/11/05-23:46:50.117 2ea4 Delete type=2 #419
+2025/11/05-23:46:50.117 2ea4 Delete type=2 #420
+2025/11/05-23:46:50.117 2ea4 Delete type=2 #421
+2025/11/05-23:46:50.117 2ea4 Delete type=2 #422
+2025/11/05-23:46:50.117 2ea4 Delete type=2 #423
+2025/11/05-23:46:50.117 2ea4 Delete type=2 #424
+2025/11/05-23:46:50.118 2ea4 Delete type=2 #427
+2025/11/05-23:48:26.743 2ea4 Level-0 table #435: started
+2025/11/05-23:48:26.859 2ea4 Level-0 table #435: 878605 bytes OK
+2025/11/05-23:48:26.864 2ea4 Delete type=0 #426
